@@ -1,5 +1,7 @@
 # agent-harness-ts
 
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org) [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE) [![Author Credentials](https://img.shields.io/badge/Credentials-certificate.masali.dev-38bdf8?style=flat-square)](https://certificate.masali.dev)
+
 > A lightweight, deterministic TypeScript runtime harness designed around non-deterministic AI models. Provides strict Zod schema validation, bounded context management, resilient failure recovery, and reproducible offline evaluation suites.
 
 ---
@@ -189,3 +191,10 @@ console.log(result.finalAnswer);
 
 ## 8. License
 MIT © Ali Furqon (`@masaligitu`)
+
+---
+
+## 9. Author & Contact
+* **Author:** Ali Furqon (`@masaligitu`)
+* **Verified AI & Cloud Credentials:** [certificate.masali.dev](https://certificate.masali.dev)
+* **Email:** `masali.dev91@gmail.com`
